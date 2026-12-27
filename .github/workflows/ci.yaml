@@ -33,7 +33,9 @@ jobs:
       run: go test ./...
   
   code-quality:
-        steps:
+    runs-on: ubuntu-latest
+
+    steps:
     - name: Checkout repository
       uses: actions/checkout@v4
 
